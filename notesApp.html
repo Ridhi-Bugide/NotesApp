@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notes</title>
+  <link rel="stylesheet" href="noteApp-style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Notes</h1>
+      <span id="count" class="count"></span>
+    </header>
+
+    <form id="note-form" class="composer" autocomplete="off">
+      <input id="note-title" type="text" placeholder="Title" maxlength="80" required />
+      <textarea id="note-body" rows="3" placeholder="Write your note…"></textarea>
+      <button type="submit">Add note</button>
+    </form>
+
+    <input id="search" class="search" type="search" placeholder="Search notes" />
+
+    <section id="notes" class="notes" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>No notes yet. Write your first one above.</p>
+  </main>
+
+  <script src="notesApp-script.js"></script>
+</body>
+</html>
