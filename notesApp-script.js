@@ -33,7 +33,7 @@ function showNotes() {
     body.textContent = note.body;
 
     const buttons = document.createElement("div");
-    buttons.className = "action";
+    buttons.className = "actions";
 
     // Edit button: makes the text editable, then saves it
     const editButton = document.createElement("button");
