@@ -48,7 +48,7 @@ function showNotes() {
         note.body = body.textContent;
         title.contentEditable = false;
         body.contentEditable = false;
-        editButton.textContent = "Edit and save";
+        editButton.textContent = "Edit";
       }
     };
 
